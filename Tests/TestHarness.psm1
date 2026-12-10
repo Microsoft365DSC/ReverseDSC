@@ -174,7 +174,7 @@ function Invoke-CSharpTestSuite
         }
     }
 
-    $executable = Join-Path -Path $RepositoryRoot -ChildPath "src\ReverseDSC.Tests\bin\$Configuration\net10.0\ReverseDSC.Tests.exe"
+    $executable = Join-Path -Path $RepositoryRoot -ChildPath "src\ReverseDSC.Tests\bin\$Configuration\net11.0\ReverseDSC.Tests.exe"
     if (-not (Test-Path -Path $executable))
     {
         throw "The C# test executable was not found at '$executable'."
